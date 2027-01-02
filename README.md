@@ -50,12 +50,12 @@ Total: **87,606** lines of code across **513** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-03 | 6 | 1 | 3 | 0 | 2 | 15 |
-| last180d | 2026-07-05 | 75 | 66 | 3 | 44 | 3 | 474 |
-| 360d | 2026-01-06 | 75 | 66 | 3 | 44 | 3 | 474 |
-| last720d | 2025-01-11 | 75 | 66 | 3 | 44 | 3 | 557 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-04 | 6 | 1 | 3 | 0 | 2 | 15 |
+| last180d | 2026-07-06 | 75 | 66 | 3 | 44 | 3 | 474 |
+| 360d | 2026-01-07 | 75 | 66 | 3 | 44 | 3 | 474 |
+| last720d | 2025-01-12 | 75 | 66 | 3 | 44 | 3 | 557 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for druk lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:51:26Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:31:22Z._
